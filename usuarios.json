@@ -1,0 +1,14 @@
+[
+  {
+    "usuario": "ruth",
+    "password": "$2b$10$yfRPyl3o04SHCdt/2C9OP.K9BTxeRjafjDQ.yDYAIM3znYy6.kL5a"
+  },
+  {
+    "usuario": "admin",
+    "password": "$2b$10$7Oo.FebDsWqg5sxRol6xde9g6d59t9TsCOL2DzvFQBZjrCpyVXxYa"
+  },
+  {
+    "usuario": "admin1",
+    "password": "$2b$10$D5V7/igCWegK2/wPeSkh6O2vHAS8r5KUjOFX.TamIsfp45zV2ctjq"
+  }
+]
